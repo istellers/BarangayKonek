@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Barangay | BarangayKonek</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="store.js"></script><script src="layout.js"></script></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="account" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></symbol><symbol id="lock" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></symbol></svg>
+<div class="app">
+<aside class="side">
+<div class="brand"><img src="images/logo.svg" alt=""><div><span class="bn">Barangay<b>Konek</b></span><small class="btag">Linking the Way, Serving Every Day</small></div></div>
+<div class="user"><i><svg class="i" aria-hidden="true"><use href="#account"/></svg></i><div class="who"><span id="uname">Resident’s Name</span><small>Resident</small></div></div>
+<nav><a href="dashboard.html"><span><i class="i ic-home"></i></span>Main Dashboard</a><a href="document-request.html"><span><i class="i ic-description"></i></span>Document Request</a><a href="complaints.html"><span><i class="i ic-chat"></i></span>Complaints</a><a href="health-record.html"><span><i class="i ic-pulse"></i></span>Health Record</a><a href="announcements.html"><span><i class="i ic-campaign"></i></span>Announcements</a><a href="officials.html"><span><i class="i ic-people"></i></span>Our Team</a><a href="about.html" class="on" aria-current="page"><span><i class="i ic-bank"></i></span>About Barangay</a></nav>
+<a class="logout" href="index.html" style="display:flex;gap:16px;padding:11px 16px"><span><i class="i ic-logout"></i></span>Log Out</a>
+</aside>
+<main class="main"><div class="bar"><span><i class="i ic-bank"></i></span>About Barangay</div><div class="abt"><div class="bg"><small>Barangay</small><b data-k="name"></b><small data-k="loc"></small></div>
+<div class="num n1"><b data-k="res"></b>Residents</div><div class="num n3"><b data-k="purok"></b>Purok</div>
+<section class="panel contact"><h3>Contact Us</h3><div><span>Contact Number</span><em data-k="phone"></em></div><div><span>E-mail</span><em data-k="email"></em></div></section>
+<div class="num n2"><b data-k="hh"></b>Households</div><div class="num n3"><b data-k="area"></b>Land Area</div></div>
+<div class="cols"><section class="panel"><h3>History</h3><p class="blk" data-k="hist"></p></section>
+<div class="stack"><section class="panel v"><h3>Vision</h3><p class="blk" data-k="vision"></p></section>
+<section class="panel v"><h3>Mission</h3><p class="blk" data-k="mission"></p></section></div></div>
+<section class="panel soft"><h3>Services Offered</h3><div class="serv">
+<div><b>Documents</b>Clearance, residency, indigency, business, good moral</div><div><b>Mediation</b>Settling disputes through the Lupon</div>
+<div><b>Health services</b>Check-ups and immunization</div><div><b>Peace and order</b>Barangay tanod patrols</div>
+<div><b>Assistance</b>Seniors, PWD, solo parents</div><div><b>Programs</b>Clean-up, Liga, and medical missions</div></div></section></main>
+</div><div class="toast" role="status"></div><script src="app.js"></script><script src="barangay.js"></script><script src="features.js"></script></body></html>

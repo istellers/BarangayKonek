@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard | BarangayKonek</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="store.js"></script><script src="layout.js"></script></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="account" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></symbol><symbol id="lock" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></symbol></svg>
+<div class="app">
+<aside class="side">
+<div class="brand"><img src="images/logo.svg" alt=""><div><span class="bn">Barangay<b>Konek</b></span><small class="btag">Linking the Way, Serving Every Day</small></div></div>
+<div class="user"><i><svg class="i" aria-hidden="true"><use href="#account"/></svg></i><div class="who"><span id="uname">Resident’s Name</span><small>Resident</small></div></div>
+<nav><a href="dashboard.html" class="on" aria-current="page"><span><i class="i ic-home"></i></span>Main Dashboard</a><a href="document-request.html"><span><i class="i ic-description"></i></span>Document Request</a><a href="complaints.html"><span><i class="i ic-chat"></i></span>Complaints</a><a href="health-record.html"><span><i class="i ic-pulse"></i></span>Health Record</a><a href="announcements.html"><span><i class="i ic-campaign"></i></span>Announcements</a><a href="officials.html"><span><i class="i ic-people"></i></span>Our Team</a><a href="about.html"><span><i class="i ic-bank"></i></span>About Barangay</a></nav>
+<a class="logout" href="index.html" style="display:flex;gap:16px;padding:11px 16px"><span><i class="i ic-logout"></i></span>Log Out</a>
+</aside>
+<main class="main"><div class="hello"><img src="images/mascot/wave-half.png" alt=""><div><h1>Good Day, <span id="gn">Resident</span>!</h1><p>Welcome to BarangayKonek, where you can access community services and stay connected with your barangay.</p></div><div class="hbrgy"><small>Your barangay</small><b id="hb">—</b><button class="btn sm alt" id="chBrgy" type="button">Change barangay</button></div></div>
+<div class="dash">
+<div class="idcard-slot">
+  <div class="idcard ph-id" id="idfront">
+    <header class="id-hdr">
+      <div class="id-seal"><img src="images/ph-coat.png" alt="Republic of the Philippines Seal"></div>
+      <div class="id-gov">
+        <b class="rep">Republic of the Philippines</b>
+        <span id="idprov">Province of —</span>
+        <span id="idcity">City / Municipality of —</span>
+        <strong id="idbrgy">BARANGAY —</strong>
+        <em id="idg" hidden>—</em>
+      </div>
+    </header>
+    <div class="id-divider"></div>
+    <div class="id-banner">RESIDENT IDENTIFICATION CARD</div>
+    <div class="idbody">
+      <div class="id-left-col">
+        <div class="photo" id="idp"></div>
+        <div class="id-sig">
+          <i></i>
+          <small>Cardholder's Signature</small>
+        </div>
+      </div>
+      <div class="id-mid-col">
+        <div class="idf">
+          <b id="idn">—</b>
+          <small>Surname, Given Name</small>
+        </div>
+        <div class="idf">
+          <b id="idm">—</b>
+          <small>Middle Name</small>
+        </div>
+        <div class="idf">
+          <b id="idd">—</b>
+          <small>Date of Birth</small>
+        </div>
+        <div class="idf">
+          <b id="ida">—</b>
+          <small>Address / Purok</small>
+        </div>
+        <div class="idf">
+          <b id="idno">—</b>
+          <small>ID Number</small>
+        </div>
+      </div>
+      <div class="id-right-col">
+        <div class="id-meta-list">
+          <div class="idf">
+            <b id="ids">—</b>
+            <small>Sex</small>
+          </div>
+          <div class="idf">
+            <b>Filipino</b>
+            <small>Nationality</small>
+          </div>
+          <div class="idf">
+            <b id="idc">—</b>
+            <small>Civil Status</small>
+          </div>
+          <div class="idf">
+            <b id="idv">—</b>
+            <small>Valid Until</small>
+          </div>
+        </div>
+        <img class="qr" src="images/qr.svg" alt="QR code">
+      </div>
+    </div>
+    <footer class="id-ftr">
+      <span>Holder is a bona fide resident of this barangay and is entitled to all privileges and services holder may require.</span>
+    </footer>
+  </div>
+  <div class="idcard ph-id idback" id="idback" hidden>
+    <div class="bk-top">IN CASE OF EMERGENCY, PLEASE NOTIFY</div>
+    <div class="bk-body">
+      <div class="idf"><b id="bkn">—</b><small>Contact Person</small></div>
+      <div class="idf"><b id="bkp">—</b><small>Contact Number</small></div>
+      <div class="idf"><b id="bka">—</b><small>Address</small></div>
+      <div class="idf"><b id="bki">—</b><small>Date Issued / Valid Until</small></div>
+    </div>
+    <div class="bk-sig"><i></i><small>Punong Barangay</small></div>
+    <div class="id-ftr">This card is non-transferable. If found, please return to the Barangay Hall of <b id="bkb">—</b>.</div>
+  </div>
+  <div class="idact"><button class="btn sm" id="idflip" type="button">Show Back</button><button class="btn sm alt" id="idview" type="button">View</button><button class="btn sm alt" id="idprint" type="button">Print</button></div>
+</div>
+<a class="tile t1" href="document-request.html"><i class="i ic-description"></i><div><strong id="cDoc">0</strong><small>Document Request</small></div><em><i class="i ic-next"></i></em></a>
+<div class="info"><i class="i inf ic-cal"></i><small>Today’s Date</small><b id="tDate">November 02, 2026</b><small id="tDay">Monday</small></div>
+<a class="tile t2" href="complaints.html"><i class="i ic-chat"></i><div><strong id="cComp">0</strong><small>My Complaints</small></div><em><i class="i ic-next"></i></em></a>
+<div class="info"><i class="i inf ic-clock"></i><small>Office Hours</small><b id="ohv">Not set</b><small id="ohd"></small></div>
+<div class="pill wide"><b>Stay connected with our barangay!</b><br>For inquiries or assistance, feel free to reach out to our barangay office.</div>
+</div>
+<div class="dash2">
+<section class="panel"><h3>Recent Announcements</h3><div id="rann"></div><a class="more" href="announcements.html">View all →</a></section>
+<section class="panel"><h3>Emergency Hotlines</h3><div class="hot" id="hot"></div></section></div></main>
+</div><div class="modal" id="cbm" hidden><div class="mbox"><button class="x" type="button" aria-label="Close">×</button><h3>Change barangay</h3><p class="meta">Choose your new location. Requests and complaints you filed in your current barangay stay with that barangay.</p><label>Province</label><div class="drop dd" id="ddp"><button class="field" type="button" aria-haspopup="listbox"><span>Select Province</span><i class="i ic-chev"></i></button><div class="menu"><input class="dsrch" placeholder="Search..." aria-label="Search"><div class="dlist" role="listbox"></div></div><input type="hidden"></div><label>City / Municipality</label><div class="drop dd" id="ddc"><button class="field" type="button" aria-haspopup="listbox"><span>Select City / Municipality</span><i class="i ic-chev"></i></button><div class="menu"><input class="dsrch" placeholder="Search..." aria-label="Search"><div class="dlist" role="listbox"></div></div><input type="hidden"></div><label>Barangay</label><div class="drop dd" id="ddb"><button class="field" type="button" aria-haspopup="listbox"><span>Select Barangay</span><i class="i ic-chev"></i></button><div class="menu"><input class="dsrch" placeholder="Search..." aria-label="Search"><div class="dlist" role="listbox"></div></div><input type="hidden"></div><button class="btn" id="cbs" type="button" style="width:100%">Save</button></div></div><div class="toast" role="status"></div><script src="history.js"></script><script src="app.js"></script><script src="barangay.js"></script><script src="features.js"></script></body></html>
